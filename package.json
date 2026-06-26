@@ -9,20 +9,26 @@
     "preview": "ng serve --configuration=production"
   },
   "dependencies": {
-    "three": "0.165.0",
-    "rxjs": "^7.8.2",
-    "@angular/core": "^21.0.0",
-    "@angular/platform-browser": "^21.0.0",
-    "@angular/compiler": "^21.0.0",
     "@angular/build": "^21.0.0",
     "@angular/cli": "^21.0.0",
     "@angular/common": "^21.0.0",
+    "@angular/compiler": "^21.0.0",
     "@angular/compiler-cli": "^21.0.0",
-    "tailwindcss": "latest"
+    "@angular/core": "^21.0.0",
+    "@angular/platform-browser": "^21.0.0",
+    "rxjs": "^7.8.2",
+    "save-dev": "^0.0.1-security",
+    "tailwindcss": "latest",
+    "three": "^0.165.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0"
-  }
+    "typescript": "^5.9.0",
+    "vite": "^6.4.3"
+  },
+  "description": "![SHV_preview](https://github.com/user-attachments/assets/8de028dc-b79c-4781-8a14-aa87261cab26)",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
